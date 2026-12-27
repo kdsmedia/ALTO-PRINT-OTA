@@ -1,22 +1,20 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.21",
-  "version_code": 22,
+  "version_name": "1.0.22",
+  "version_code": 23,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.21-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.21-release.apk",
-  "sha256": "12837cb35fa2780f22a9069b8420113ad5ff954fa64592926e0a447d2a58242d",
+  "apk_file": "AltoPrint-1.0.22-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.22-release.apk",
+  "sha256": "89380bafe422a9575ff6967370a8b04ae87984d098e915eac510e6f3a6ce72d5",
   "release_date": "2026-12-27",
-  "title": "Pembaruan AltoPrint 1.0.21",
-  "description": "Perbaikan stabilitas OTA, koneksi printer, dan keamanan gambar. Pengguna 1.0.20 dapat memperbarui otomatis.",
+  "title": "Perbaikan crash USB AltoPrint 1.0.22",
+  "description": "Aplikasi kini tetap bisa dibuka saat printer atau kabel USB terpasang sebelum izin USB diberikan.",
   "changelog": [
-    "Sakelar Periksa otomatis kini benar-benar menghentikan pemeriksaan latar belakang saat dimatikan.",
-    "APK unduhan dari versi lama tidak lagi ditawarkan saat manifest baru tersedia.",
-    "Koneksi Bluetooth/USB ditutup dan status diperbarui saat transfer gagal.",
-    "Transfer USB tidak lagi berisiko berhenti saat driver mengembalikan 0 byte.",
-    "EXIF gambar memakai AndroidX dan pembukaan berkas memakai package query yang benar.",
-    "Pembatalan coroutine OTA tidak lagi dilaporkan sebagai kegagalan unduhan."
+    "Memperbaiki crash saat aplikasi dibuka dengan perangkat USB terpasang sebelum izin USB diberikan.",
+    "Metadata USB yang gagal dibaca tidak lagi menghentikan aplikasi.",
+    "Preview PDF mengikuti orientasi dan ukuran kertas.",
+    "Pemulihan koneksi USB/Bluetooth dan pembaruan OTA tetap disertakan."
   ],
   "size_bytes": 12313743
 }
