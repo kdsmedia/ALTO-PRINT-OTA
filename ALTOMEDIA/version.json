@@ -1,21 +1,21 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.29",
-  "version_code": 30,
+  "version_name": "1.0.30",
+  "version_code": 31,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.29-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.29-release.apk",
-  "sha256": "aede2d27d67288131e4b105665d7f23c29614ff029e7f10e6015ee04337d7002",
+  "apk_file": "AltoPrint-1.0.30-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.30-release.apk",
+  "sha256": "4962548e112164bad8937718a5854e6f4ef9301f1a852ee516f3e818d973cfa6",
   "release_date": "2026-12-27",
-  "title": "Cetak Buku & Duplex AltoPrint 1.0.29",
-  "description": "Menambahkan Cetak Buku dari PDF: duplex manual (cetak dua sisi dengan kertas dibalik) dan booklet lipat. Urutan sisi belakang bisa dipilih, margin jilid, pratinjau tiap sisi, dan uji 2 lembar.",
+  "title": "Cetak Buku & Duplex AltoPrint 1.0.30",
+  "description": "Cetak buku dari PDF: duplex manual dan booklet lipat. Perbaikan margin jilid mengikuti sisi fisik (depan kiri, belakang kanan) agar rentang halaman genap atau tidak berurutan tetap rapi.",
   "changelog": [
     "Cetak buku duplex manual: sisi depan → balik kertas → sisi belakang.",
     "Booklet lipat: 2 halaman per sisi, dipad ke kelipatan 4, lipat & staples.",
-    "Pilihan urutan sisi belakang (naik/turun) dan uji 2 lembar untuk alignment.",
-    "Margin jilid (gutter) dicerminkan untuk halaman ganjil/genap.",
-    "Pratinjau sisi depan & belakang per lembar sebelum mencetak."
+    "Urutan sisi belakang (naik/turun), uji 2 lembar, pratinjau tiap sisi.",
+    "Margin jilid mengikuti sisi fisik: depan kiri, belakang kanan.",
+    "Perbaikan: rentang halaman yang mulai dari halaman genap tetap sejajar."
   ],
   "size_bytes": 12395663
 }
