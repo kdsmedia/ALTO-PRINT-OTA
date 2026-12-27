@@ -1,21 +1,21 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.27",
-  "version_code": 28,
+  "version_name": "1.0.28",
+  "version_code": 29,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.27-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.27-release.apk",
-  "sha256": "b1c75385d3d129797599855604bd22f33681d6b7f5ef2215226beecd4774a37c",
+  "apk_file": "AltoPrint-1.0.28-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.28-release.apk",
+  "sha256": "9019e95eba2239f1e23b73cb98dc782bd5774c39a777ae4de36d76c3ef1e4b2e",
   "release_date": "2026-12-27",
-  "title": "Perawatan Printer & Uji Nozzle AltoPrint 1.0.27",
-  "description": "Menambahkan layar Perawatan Printer: pola uji nozzle, halaman uji, dan self-test thermal dicetak lewat jalur printer yang sama sehingga hasilnya nyata. Head cleaning diarahkan ke Epson Smart Panel karena perintah publik ESC/P-R/PCL tidak menyediakannya.",
+  "title": "Template Foto KTP & Pas Foto AltoPrint 1.0.28",
+  "description": "Menambahkan template foto KTP, 2×3, 3×4, 4×3, 4×6, dan 6×4 cm. Satu lembar A4 otomatis diisi sebanyak mungkin sesuai ukuran template, dan foto yang diunggah otomatis diskalakan ke ukuran template.",
   "changelog": [
-    "Layar Perawatan Printer baru dengan pola uji nozzle untuk memeriksa nozzle tersumbat.",
-    "Cetak halaman uji dan self-test thermal langsung dari aplikasi.",
-    "Status media (kertas/error) dan profil printer tampil di layar perawatan.",
-    "Head cleaning dijelaskan tidak tersedia lewat USB/Bluetooth; tersedia tautan ke Epson Smart Panel.",
-    "Kapabilitas perawatan mengikuti profil printer: ESC/P-R, ESC/POS, dan PCL."
+    "Template KTP (8,56 × 5,4 cm) otomatis mengisi 10 foto per lembar A4.",
+    "Template 2×3, 3×4, 4×3, 4×6, dan 6×4 cm dengan hitungan otomatis per lembar.",
+    "Foto yang diunggah otomatis diperkecil/diperbesar ke ukuran template.",
+    "Pilihan jarak antar foto dan garis potong.",
+    "Pratinjau susunan sebelum mencetak, plus integrasi antrean cetak."
   ],
-  "size_bytes": 12346511
+  "size_bytes": 12362895
 }
