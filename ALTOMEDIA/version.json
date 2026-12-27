@@ -1,21 +1,21 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.28",
-  "version_code": 29,
+  "version_name": "1.0.29",
+  "version_code": 30,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.28-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.28-release.apk",
-  "sha256": "9019e95eba2239f1e23b73cb98dc782bd5774c39a777ae4de36d76c3ef1e4b2e",
+  "apk_file": "AltoPrint-1.0.29-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.29-release.apk",
+  "sha256": "aede2d27d67288131e4b105665d7f23c29614ff029e7f10e6015ee04337d7002",
   "release_date": "2026-12-27",
-  "title": "Template Foto KTP & Pas Foto AltoPrint 1.0.28",
-  "description": "Menambahkan template foto KTP, 2×3, 3×4, 4×3, 4×6, dan 6×4 cm. Satu lembar A4 otomatis diisi sebanyak mungkin sesuai ukuran template, dan foto yang diunggah otomatis diskalakan ke ukuran template.",
+  "title": "Cetak Buku & Duplex AltoPrint 1.0.29",
+  "description": "Menambahkan Cetak Buku dari PDF: duplex manual (cetak dua sisi dengan kertas dibalik) dan booklet lipat. Urutan sisi belakang bisa dipilih, margin jilid, pratinjau tiap sisi, dan uji 2 lembar.",
   "changelog": [
-    "Template KTP (8,56 × 5,4 cm) otomatis mengisi 10 foto per lembar A4.",
-    "Template 2×3, 3×4, 4×3, 4×6, dan 6×4 cm dengan hitungan otomatis per lembar.",
-    "Foto yang diunggah otomatis diperkecil/diperbesar ke ukuran template.",
-    "Pilihan jarak antar foto dan garis potong.",
-    "Pratinjau susunan sebelum mencetak, plus integrasi antrean cetak."
+    "Cetak buku duplex manual: sisi depan → balik kertas → sisi belakang.",
+    "Booklet lipat: 2 halaman per sisi, dipad ke kelipatan 4, lipat & staples.",
+    "Pilihan urutan sisi belakang (naik/turun) dan uji 2 lembar untuk alignment.",
+    "Margin jilid (gutter) dicerminkan untuk halaman ganjil/genap.",
+    "Pratinjau sisi depan & belakang per lembar sebelum mencetak."
   ],
-  "size_bytes": 12362895
+  "size_bytes": 12395663
 }
