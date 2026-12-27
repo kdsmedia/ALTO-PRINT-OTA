@@ -1,21 +1,21 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.35",
-  "version_code": 36,
+  "version_name": "1.0.36",
+  "version_code": 37,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.35-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.35-release.apk",
-  "sha256": "55a1a52d9b28d0fcc7b75218dbcdecf6567bc864df1d014745b45dc314cadab2",
+  "apk_file": "AltoPrint-1.0.36-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.36-release.apk",
+  "sha256": "5e8713e6ff6531c8a8fb367a9b1fee8426aa1028c6e46e7a7b3f4d8107bc1f6a",
   "release_date": "2026-12-27",
-  "title": "Audit & Nota Thermal AltoPrint 1.0.35",
-  "description": "Audit menyeluruh: pratinjau nota mengikuti DPI printer, label sambungan tidak terpotong, batas input aman, dan deteksi thermal Bluetooth lebih baik.",
+  "title": "Banner AdMob AltoPrint 1.0.36",
+  "description": "Banner Google AdMob di bagian bawah layar utama/fitur dan satu banner strategis di Dashboard; layar kritis tetap bebas iklan.",
   "changelog": [
-    "Pratinjau nota memakai DPI printer; jumlah halaman sama dengan hasil cetak.",
-    "Label 'Bersambung...' diberi ruang; batas input toko/barang/catatan.",
-    "Deteksi otomatis printer thermal Bluetooth lewat nama perangkat.",
-    "Pemulihan antrean dan jalur OTA dirapikan.",
-    "122 unit test lulus; Android Lint 0 error."
+    "Banner AdMob 320x50 di bagian bawah layar utama/fitur.",
+    "Banner tambahan di Dashboard dekat status printer.",
+    "Pratinjau cetak, scanner, editor, pengaturan, OTA, dan halaman legal bebas iklan.",
+    "Banner disembunyikan otomatis jika iklan gagal dimuat.",
+    "Kebijakan privasi dan README diperbarui untuk AdMob; 122 unit test lulus, lint 0 error."
   ],
-  "size_bytes": 12428431
+  "size_bytes": 15968966
 }
