@@ -1,21 +1,21 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.34",
-  "version_code": 35,
+  "version_name": "1.0.35",
+  "version_code": 36,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.34-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.34-release.apk",
-  "sha256": "8ed41e7bdd7aae9705586afd449e63027b849b1df8839ffd88529db1ea348425",
+  "apk_file": "AltoPrint-1.0.35-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.35-release.apk",
+  "sha256": "55a1a52d9b28d0fcc7b75218dbcdecf6567bc864df1d014745b45dc314cadab2",
   "release_date": "2026-12-27",
-  "title": "Nota Belanja Thermal AltoPrint 1.0.34",
-  "description": "Pembuat nota belanja dengan cetak thermal 58/80/100 mm via USB atau Bluetooth, profil printer, densitas, feed, dan potong kertas.",
+  "title": "Audit & Nota Thermal AltoPrint 1.0.35",
+  "description": "Audit menyeluruh: pratinjau nota mengikuti DPI printer, label sambungan tidak terpotong, batas input aman, dan deteksi thermal Bluetooth lebih baik.",
   "changelog": [
-    "Nota belanja: nama barang, jumlah, harga, tombol tambah, subtotal, dan total.",
-    "Cetak thermal via USB/Bluetooth; profil ESC/POS dapat dipilih manual.",
-    "Densitas thermal, feed akhir, potong kertas, dan opsi potong tiap halaman.",
-    "Nota panjang tetap satu gulungan; potong hanya di akhir.",
-    "Raster ESC/POS memangkas baris kosong; 122 unit test lulus."
+    "Pratinjau nota memakai DPI printer; jumlah halaman sama dengan hasil cetak.",
+    "Label 'Bersambung...' diberi ruang; batas input toko/barang/catatan.",
+    "Deteksi otomatis printer thermal Bluetooth lewat nama perangkat.",
+    "Pemulihan antrean dan jalur OTA dirapikan.",
+    "122 unit test lulus; Android Lint 0 error."
   ],
   "size_bytes": 12428431
 }
