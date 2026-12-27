@@ -1,20 +1,21 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.26",
-  "version_code": 27,
+  "version_name": "1.0.27",
+  "version_code": 28,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.26-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.26-release.apk",
-  "sha256": "0c67f226cb453dcefdd7ac4f4dee8bee49b3c22b30697960157c758fc74ac44d",
+  "apk_file": "AltoPrint-1.0.27-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.27-release.apk",
+  "sha256": "b1c75385d3d129797599855604bd22f33681d6b7f5ef2215226beecd4774a37c",
   "release_date": "2026-12-27",
-  "title": "Perbaikan Cetak Lanskap AltoPrint 1.0.26",
-  "description": "Mode lanskap kini menghasilkan halaman lanskap pada kertas. Halaman yang disusun lanskap diputar menjadi raster fisik potret sebelum dikirim ke printer, sehingga printer Epson ESC/P-R dan PCL tidak lagi kembali ke potret atau memotong sisi halaman.",
+  "title": "Perawatan Printer & Uji Nozzle AltoPrint 1.0.27",
+  "description": "Menambahkan layar Perawatan Printer: pola uji nozzle, halaman uji, dan self-test thermal dicetak lewat jalur printer yang sama sehingga hasilnya nyata. Head cleaning diarahkan ke Epson Smart Panel karena perintah publik ESC/P-R/PCL tidak menyediakannya.",
   "changelog": [
-    "Memperbaiki hasil cetak mode lanskap yang sebelumnya tetap keluar sebagai potret.",
-    "Halaman lanskap diputar baris demi baris ke raster fisik potret tanpa bitmap halaman kedua agar memori tetap hemat.",
-    "ESC/P-R memakai ukuran kertas fisik potret pada setj; PCL memakai orientasi potret dan raster yang sudah diputar.",
-    "Orientasi lanskap tetap didukung untuk PDF, teks, gambar, Word, Excel, dan PowerPoint."
+    "Layar Perawatan Printer baru dengan pola uji nozzle untuk memeriksa nozzle tersumbat.",
+    "Cetak halaman uji dan self-test thermal langsung dari aplikasi.",
+    "Status media (kertas/error) dan profil printer tampil di layar perawatan.",
+    "Head cleaning dijelaskan tidak tersedia lewat USB/Bluetooth; tersedia tautan ke Epson Smart Panel.",
+    "Kapabilitas perawatan mengikuti profil printer: ESC/P-R, ESC/POS, dan PCL."
   ],
-  "size_bytes": 12330127
+  "size_bytes": 12346511
 }
