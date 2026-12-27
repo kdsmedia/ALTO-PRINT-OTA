@@ -1,22 +1,20 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.24",
-  "version_code": 25,
+  "version_name": "1.0.25",
+  "version_code": 26,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.24-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.24-release.apk",
-  "sha256": "ad7fcb36b222004c0a65664abc5a76271c0fd92e2ec71cd7908a206d54639d8a",
+  "apk_file": "AltoPrint-1.0.25-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.25-release.apk",
+  "sha256": "33b7bc5a856195a75e021072b5d8c4def07264b2dc850f22c30da597a1cd1b40",
   "release_date": "2026-12-27",
-  "title": "Perbaikan Pembacaan Sumber Cetak AltoPrint 1.0.24",
-  "description": "Sumber cetak kini dibaca lebih andal: pratinjau tidak lagi menghabiskan memori untuk empat halaman 360 DPI, gambar diproses dengan sampling dan orientasi EXIF, MIME dikenali dari nama berkas, dan dokumen Word/Excel/PowerPoint dapat dicetak sebagai teks.",
+  "title": "Perbaikan Pratinjau Gambar AltoPrint 1.0.25",
+  "description": "Pratinjau gambar yang gagal dengan pesan Stream gambar tidak tersedia kini membaca sumber melalui salinan cache lokal sekali, sehingga penyedia berkas satu-kali atau non-seekable tetap dapat dicetak.",
   "changelog": [
-    "Pratinjau cetak memakai resolusi layar; mencegah kehabisan memori saat membuka foto, PDF, atau dokumen besar.",
-    "Pembacaan gambar lebih kuat: sampling ukuran, orientasi EXIF, format gambar umum, dan pesan galat yang jelas.",
-    "Deteksi MIME memakai nama berkas ketika penyedia berkas hanya memberi application/octet-stream.",
-    "Dukungan cetak DOCX, XLSX, dan PPTX sebagai teks yang dipaginasi; PDF, TXT, CSV, dan gambar tetap didukung.",
-    "Ukuran teks mengikuti DPI printer sehingga hasil pratinjau dan hasil cetak konsisten.",
-    "Perbaikan crash USB dan judul pratinjau 1.0.22/1.0.23 tetap disertakan."
+    "Memperbaiki pratinjau gambar yang gagal dengan pesan Stream gambar tidak tersedia.",
+    "Stream gambar dari penyedia dibaca sekali ke berkas cache, lalu bounds, piksel, dan EXIF dibaca dari berkas lokal.",
+    "Fallback membuka file descriptor dan berkas file://; batas ukuran 64 MB mencegah memori berlebih.",
+    "Sampling gambar, orientasi EXIF, MIME dari nama berkas, serta dukungan DOCX/XLSX/PPTX dari 1.0.24 tetap disertakan."
   ],
   "size_bytes": 12330127
 }
