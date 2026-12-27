@@ -1,21 +1,22 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.20",
-  "version_code": 21,
+  "version_name": "1.0.21",
+  "version_code": 22,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.20-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.20-release.apk",
-  "sha256": "95e57ab58f684701cbdd604c165f19b3bed41cb731f32244066654e01c09db48",
+  "apk_file": "AltoPrint-1.0.21-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.21-release.apk",
+  "sha256": "12837cb35fa2780f22a9069b8420113ad5ff954fa64592926e0a447d2a58242d",
   "release_date": "2026-12-27",
-  "title": "Pembaruan AltoPrint 1.0.20",
-  "description": "OTA dipindahkan ke endpoint publik ALTO-PRINT-OTA. Aplikasi 1.0.18/1.0.19 yang masih memakai URL repo private perlu memasang 1.0.20 manual sekali; setelah itu popup pembaruan otomatis berjalan lagi.",
+  "title": "Pembaruan AltoPrint 1.0.21",
+  "description": "Perbaikan stabilitas OTA, koneksi printer, dan keamanan gambar. Pengguna 1.0.20 dapat memperbarui otomatis.",
   "changelog": [
-    "Endpoint OTA dipindahkan ke repo publik ALTO-PRINT-OTA agar source dan signing tetap private.",
-    "Migrasi otomatis URL manifest lama ke endpoint OTA baru.",
-    "Koneksi printer Bluetooth SPP dan dukungan multi-printer tetap tersedia.",
-    "Cetak thermal 58/80/100 mm dan borderless.",
-    "Rilis ini memakai sertifikat penandatangan baru; aplikasi 1.0.18 harus dilepas sekali."
+    "Sakelar Periksa otomatis kini benar-benar menghentikan pemeriksaan latar belakang saat dimatikan.",
+    "APK unduhan dari versi lama tidak lagi ditawarkan saat manifest baru tersedia.",
+    "Koneksi Bluetooth/USB ditutup dan status diperbarui saat transfer gagal.",
+    "Transfer USB tidak lagi berisiko berhenti saat driver mengembalikan 0 byte.",
+    "EXIF gambar memakai AndroidX dan pembukaan berkas memakai package query yang benar.",
+    "Pembatalan coroutine OTA tidak lagi dilaporkan sebagai kegagalan unduhan."
   ],
-  "size_bytes": 12313627
+  "size_bytes": 12313743
 }
