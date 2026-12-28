@@ -1,21 +1,22 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.36",
-  "version_code": 37,
+  "version_name": "1.0.37",
+  "version_code": 38,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.36-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.36-release.apk",
-  "sha256": "5e8713e6ff6531c8a8fb367a9b1fee8426aa1028c6e46e7a7b3f4d8107bc1f6a",
-  "release_date": "2026-12-27",
-  "title": "Banner AdMob AltoPrint 1.0.36",
-  "description": "Banner Google AdMob di bagian bawah layar utama/fitur dan satu banner strategis di Dashboard; layar kritis tetap bebas iklan.",
+  "apk_file": "AltoPrint-1.0.37-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.37-release.apk",
+  "sha256": "5501850984addce987e17dcdb4e20c51cdcd8c8eaadbb4cec2e3b98a6b8f5680",
+  "release_date": "2026-12-28",
+  "title": "Android 16 (SDK 36) + perbaikan cetak",
+  "description": "AltoPrint kini menargetkan Android 16 (API 36) sesuai kebijakan Google Play, dengan compileSdk 36, tata letak edge-to-edge yang aman, dan native library selaras 16 KB. Rilis ini juga membawa perbaikan render, antrean cetak, OTA, penyimpanan berkas, dan pengaturan.",
   "changelog": [
-    "Banner AdMob 320x50 di bagian bawah layar utama/fitur.",
-    "Banner tambahan di Dashboard dekat status printer.",
-    "Pratinjau cetak, scanner, editor, pengaturan, OTA, dan halaman legal bebas iklan.",
-    "Banner disembunyikan otomatis jika iklan gagal dimuat.",
-    "Kebijakan privasi dan README diperbarui untuk AdMob; 122 unit test lulus, lint 0 error."
+    "Target SDK 36 (Android 16) dan compileSdk 36; AGP 8.10.1, Gradle 8.11.1, build-tools 36.0.0.",
+    "Tata letak edge-to-edge memakai WindowInsets.safeDrawing; manifest tanpa kunci orientasi/resizability.",
+    "Native library DataStore selaras 16 KB dan APK lolos zipalign -P 16.",
+    "Perbaikan render gambar, paginasi nota, kapasitas halaman, dan pemulihan pekerjaan cetak.",
+    "Perbaikan OTA (header/cache dan unduhan yang dipulihkan), sanitasi nama berkas, serta pengaturan.",
+    "130 unit test lulus, lint 0 error."
   ],
-  "size_bytes": 15968966
+  "size_bytes": 15968970
 }

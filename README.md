@@ -7,6 +7,6 @@ Repository ini hanya berisi artefak pembaruan publik untuk AltoPrint.
 - `ALTOMEDIA/aab/` — AAB rilis
 - `ALTOMEDIA/CHECKSUMS.txt` — checksum APK dan AAB
 
-Versi terbaru: `1.0.36` (versionCode 37).
+Versi terbaru: `1.0.37` (versionCode 38), target Android 16 (SDK 36).
 
 Tidak ada source code, keystore, atau kredensial signing di repository ini.
