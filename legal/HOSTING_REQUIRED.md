@@ -41,12 +41,13 @@ git push origin main
 Ganti semua canonical/OG/sitemap/robots ke domain final, aktifkan HTTPS,
 lalu uji redirect `http` → `https`. Jangan memakai dua URL canonical berbeda.
 
-### Status saat paket dibuat
+### Status per 28 Desember 2026
 
-Halaman sudah dibuat dan siap diunggah, tetapi **belum live** karena push ke
-repo OTA ditolak (token/akses tidak tersedia di lingkungan build). Jangan
-mengisi URL Play Console sebelum URL benar-benar dapat dibuka. Tidak ada
-halaman yang boleh mengaku "live" sebelum deployment berhasil.
+Halaman sudah diunggah ke `kdsmedia/ALTO-PRINT-OTA` folder `legal/` dan
+GitHub Pages sudah diaktifkan (branch main, root). URL privacy sudah diuji
+HTTP 200. Halaman masih dapat diubah dengan commit baru; setelah commit,
+tunggu build Pages selesai lalu uji ulang. Jangan mengubah canonical tanpa
+memperbarui sitemap/robots/Play Console.
 
 ### Alternatif Blogger
 
