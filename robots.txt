@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /assets/private/
+Sitemap: https://kdsmedia.github.io/ALTO-PRINT-OTA/legal/sitemap.xml
