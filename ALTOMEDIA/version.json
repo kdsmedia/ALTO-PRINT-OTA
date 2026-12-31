@@ -6,8 +6,8 @@
   "mandatory": false,
   "apk_file": "AltoPrint-1.0.37-release.apk",
   "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.37-release.apk",
-  "sha256": "5501850984addce987e17dcdb4e20c51cdcd8c8eaadbb4cec2e3b98a6b8f5680",
-  "release_date": "2026-12-28",
+  "sha256": "f5ea0fcdcf70bc8fe986a3ab0b8639b1cc779985d2b313a7ec13585b6d2e3bf9",
+  "release_date": "2026-12-31",
   "title": "Android 16 (SDK 36) + perbaikan cetak",
   "description": "AltoPrint kini menargetkan Android 16 (API 36) sesuai kebijakan Google Play, dengan compileSdk 36, tata letak edge-to-edge yang aman, dan native library selaras 16 KB. Rilis ini juga membawa perbaikan render, antrean cetak, OTA, penyimpanan berkas, dan pengaturan.",
   "changelog": [
