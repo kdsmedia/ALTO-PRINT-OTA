@@ -22,7 +22,7 @@ GitHub Pages, hosting biasa, atau Blogger.
 Semua halaman memakai CSS inline, meta description, canonical, Open Graph,
 Twitter Card, dan schema WebPage/SoftwareApplication. URL kanonik saat ini
 mengarah ke `https://kdsmedia.github.io/ALTO-PRINT-OTA/legal/`; ubah jika
-domain/hosting berbeda. Halaman belum live; lihat `HOSTING_REQUIRED.md`.
+domain/hosting berbeda. Halaman sudah live di GitHub Pages (diuji HTTP 200); lihat `HOSTING_REQUIRED.md` untuk pengelolaan.
 
 Catatan: screenshot di `assets/` adalah render UI, bukan tangkapan perangkat.
 Ganti dengan screenshot nyata sebelum publikasi Play Store.
