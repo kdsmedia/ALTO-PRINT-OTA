@@ -1,22 +1,19 @@
 {
   "app_name": "AltoPrint",
-  "version_name": "1.0.37",
-  "version_code": 38,
+  "version_name": "1.0.38",
+  "version_code": 39,
   "minimum_version_code": 1,
   "mandatory": false,
-  "apk_file": "AltoPrint-1.0.37-release.apk",
-  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.37-release.apk",
-  "sha256": "f5ea0fcdcf70bc8fe986a3ab0b8639b1cc779985d2b313a7ec13585b6d2e3bf9",
+  "apk_file": "AltoPrint-1.0.38-release.apk",
+  "apk_url": "https://raw.githubusercontent.com/kdsmedia/ALTO-PRINT-OTA/main/ALTOMEDIA/apk/AltoPrint-1.0.38-release.apk",
+  "sha256": "b48e3b838aa1db4fdf824c945a87eb23c8997ceadb8d827f5591fa68bbe09359",
   "release_date": "2026-12-31",
-  "title": "Android 16 (SDK 36) + perbaikan cetak",
-  "description": "AltoPrint kini menargetkan Android 16 (API 36) sesuai kebijakan Google Play, dengan compileSdk 36, tata letak edge-to-edge yang aman, dan native library selaras 16 KB. Rilis ini juga membawa perbaikan render, antrean cetak, OTA, penyimpanan berkas, dan pengaturan.",
+  "title": "OTA 1.0.38 aktif",
+  "description": "Rilis 1.0.38 (versionCode 39) diperlukan agar perangkat yang sudah memakai 1.0.37 (versionCode 38) menerima pembaruan OTA. Paket diverifikasi SHA-256 dan sertifikat penandatangan.",
   "changelog": [
-    "Target SDK 36 (Android 16) dan compileSdk 36; AGP 8.10.1, Gradle 8.11.1, build-tools 36.0.0.",
-    "Tata letak edge-to-edge memakai WindowInsets.safeDrawing; manifest tanpa kunci orientasi/resizability.",
-    "Native library DataStore selaras 16 KB dan APK lolos zipalign -P 16.",
-    "Perbaikan render gambar, paginasi nota, kapasitas halaman, dan pemulihan pekerjaan cetak.",
-    "Perbaikan OTA (header/cache dan unduhan yang dipulihkan), sanitasi nama berkas, serta pengaturan.",
-    "130 unit test lulus, lint 0 error."
+    "Menaikkan versionCode menjadi 39 dan versionName menjadi 1.0.38 agar OTA mendeteksi pembaruan dari 1.0.37.",
+    "Manifest OTA dan APK dipublikasikan di repo ALTO-PRINT-OTA; unduhan tetap diverifikasi SHA-256 dan sertifikat.",
+    "Tidak ada perubahan fitur lain pada rilis ini."
   ],
-  "size_bytes": 15968970
+  "size_bytes": 15968966
 }
