@@ -9,4 +9,8 @@ Repository ini hanya berisi artefak pembaruan publik untuk AltoPrint.
 
 Versi terbaru: `1.0.37` (versionCode 38), target Android 16 (SDK 36).
 
+Halaman legal dan informasi aplikasi: https://kdsmedia.github.io/ALTO-PRINT-OTA/legal/
+
+Privacy Policy: https://kdsmedia.github.io/ALTO-PRINT-OTA/legal/privacy-policy.html
+
 Tidak ada source code, keystore, atau kredensial signing di repository ini.
